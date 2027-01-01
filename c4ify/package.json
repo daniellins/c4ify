@@ -22,7 +22,7 @@
     "render:examples": "node scripts/render-examples.mjs"
   },
   "devDependencies": {
-    "ajv": "^8.17.1",
+    "ajv": "^8.21.0",
     "simple-icons": "16.34.0"
   },
   "overrides": {
